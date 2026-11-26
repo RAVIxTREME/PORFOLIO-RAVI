@@ -1,0 +1,73 @@
+{
+  "pdf": "/Ravi_Bhosale_Resume.pdf",
+  "name": "Ravi Bhosale",
+  "email": null,
+  "location": "Nashik, Maharashtra, India",
+  "links": [
+    {
+      "href": "https://github.com/RAVIxTREME",
+      "label": "github.com/RAVIxTREME"
+    },
+    {
+      "href": "https://www.linkedin.com/in/ravi-bhosale-a6291a393",
+      "label": "linkedin.com/in/ravi-bhosale-a6291a393"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Education",
+      "entries": [
+        {
+          "title": "Diploma in Engineering, MSBTE, Maharashtra",
+          "subtitle": "",
+          "meta": "First semester (current)",
+          "bullets": [],
+          "rows": [
+            {
+              "label": "Course",
+              "value": "Basic Mathematics (311302)"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "bullets": [],
+      "rows": [],
+      "notes": []
+    },
+    {
+      "title": "Projects",
+      "entries": [
+        {
+          "title": "Study Alert (in progress)",
+          "subtitle": "Python · OpenCV · Webcam",
+          "meta": "",
+          "bullets": [
+            "Webcam app that detects phone use and distraction, then sends an alert."
+          ],
+          "rows": [],
+          "notes": []
+        }
+      ],
+      "bullets": [],
+      "rows": [],
+      "notes": []
+    },
+    {
+      "title": "Skills",
+      "entries": [],
+      "bullets": [],
+      "rows": [
+        {
+          "label": "Languages",
+          "value": "Python"
+        },
+        {
+          "label": "Tools",
+          "value": "Jupyter, Git, Linux"
+        }
+      ],
+      "notes": []
+    }
+  ]
+}
