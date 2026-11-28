@@ -21,7 +21,7 @@ const initials = (name: string) =>
   name
     .replace(/(Pvt\.|Ltd\.|Private|Limited)/g, '')
     .split(/\s+/)
-    .filter(Boolean)
+    .filter((w) => /[A-Za-z]/.test(w))
     .slice(0, 2)
     .map((w) => w[0])
     .join('')
@@ -44,16 +44,16 @@ export function Timeline() {
       current: /present/i.test(r.period),
       edu: false,
     })),
-    {
-      key: 'edu',
-      period: content.education.period,
-      title: content.education.degree,
-      org: content.education.school,
-      where: 'Nashik, Maharashtra',
-      bullets: [] as string[],
-      current: false,
+    ...content.education.map((e, j) => ({
+      key: `edu-${j}`,
+      period: e.period,
+      title: e.degree,
+      org: e.school,
+      where: '',
+      bullets: e.grade ? [`Grade: ${e.grade}`] : ([] as string[]),
+      current: /present/i.test(e.period),
       edu: true,
-    },
+    })),
   ]
 
   return (
@@ -68,7 +68,7 @@ export function Timeline() {
           style={{ '--i': i } as CSSProperties}
         >
           <span className="tl-node" aria-hidden>
-            {it.edu ? <FactIcon name="study" /> : <span>{String(items.length - 1 - i).padStart(2, '0')}</span>}
+            {it.edu ? <FactIcon name="study" /> : <span>{String(content.experience.length - i).padStart(2, '0')}</span>}
           </span>
           <article className="tl-card">
             <header className="tl-head">

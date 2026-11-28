@@ -105,6 +105,7 @@ export function Connect() {
           Ha<span className="connect-tilt">v</span>e an idea?
         </h2>
         <p className="connect-sub">Let&apos;s connect</p>
+        {/* <p className="connect-sub2">Have a project, opportunity, or interesting idea? I'd love to hear from you.</p> */}
       </header>
 
       <div className="connect reveal">
@@ -112,7 +113,7 @@ export function Connect() {
           <Tile href={`mailto:${content.email}`} className="tile--mail tile--l" label={`Email ${content.email}`} i={0}>
             <Icon d={MAIL} />
             <span className="tile-text">{content.email}</span>
-            <span className="tile-cta">write to me →</span>
+            <span className="tile-cta">SEND ME AN EMAIL →</span>
           </Tile>
           <Tile href={gh} className="tile--l" label="GitHub" i={1}>
             <Icon d={siGithub.path} />
@@ -134,11 +135,11 @@ export function Connect() {
           <div className="info-tile">
             <NightDesk />
             <LiveClock className="info-clock" />
-            <span className="info-sub">IST · usually replies within a day</span>
+            <span className="info-sub">IST (UTC +5:30) · Usually replies</span>
           </div>
           <div className="info-tile">
             <Globe size={112} />
-            <span className="info-place">Nashik, India</span>
+            <span className="info-place">Pune, Maharashtra, India</span>
             <span className="status">
               <i aria-hidden /> Open to opportunities
             </span>

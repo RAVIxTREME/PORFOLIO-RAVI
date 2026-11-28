@@ -9,47 +9,60 @@ type Group = { name: string; line: string; tools: Tool[]; hot?: boolean }
 
 const GROUPS: Group[] = [
   {
-    name: 'Backend',
-    line: 'APIs that hold up under load',
+    name: 'Backend & Database',
+    line: 'Building server-side logic and managing data',
     hot: true,
+
     tools: [
+      { icon: 'django', name: 'Django', color: '#44b78b' },
+      { icon: 'flask', name: 'Flask', color: '#3babc3' },
       { icon: 'node', name: 'Node.js', color: '#5fa04e' },
-      { icon: 'typescript', name: 'TypeScript', color: '#3178c6' },
-      { icon: 'postgres', name: 'PostgreSQL', color: '#4169e1' },
-      { icon: 'redis', name: 'Redis', color: '#ff4438' },
+      { icon: 'mysql', name: 'MySQL', color: '#4479a1' },
       { icon: 'mongodb', name: 'MongoDB', color: '#47a248' },
+      // Restapi frameworkk
+      { icon: 'fastapi', name: 'FastAPI', color: '#009688' },
+      { icon: 'express', name: 'Express', color: '#8c8c8c' },
     ],
   },
   {
-    name: 'Infra',
-    line: 'ship it, keep it up',
-    tools: [
-      { icon: 'docker', name: 'Docker', color: '#2496ed' },
-      { icon: 'aws', name: 'AWS', color: '#ff9900' },
-      { icon: 'linux', name: 'Linux', color: '#e8a400' },
-      { icon: 'git', name: 'Git', color: '#f03c2e' },
-    ],
-  },
-  {
-    name: 'Mobile',
-    line: 'in people’s pockets',
-    tools: [
-      { icon: 'flutter', name: 'Flutter', color: '#02569b' },
-      { icon: 'dart', name: 'Dart', color: '#0175c2' },
-      { icon: 'react', name: 'React Native', color: '#149eca' },
-      { icon: 'firebase', name: 'Firebase', color: '#dd2c00' },
-      { icon: 'supabase', name: 'Supabase', color: '#3fcf8e' },
-    ],
-  },
-  {
-    name: 'Data & AI',
-    line: 'making sense of it',
+    name: 'Programming',
+    line: 'Building logic and bringing ideas to life',
     tools: [
       { icon: 'python', name: 'Python', color: '#3776ab' },
-      { icon: 'flask', name: 'Flask', color: '#3babc3' },
-      { icon: 'jupyter', name: 'Jupyter', color: '#f37626' },
+      { icon: 'javascript', name: 'JavaScript', color: '#f7df1e' },
+
+      { icon: 'cpp', name: 'C++', color: '#00599c' },
+      { icon: 'c', name: 'C', color: '#fffb00' },
     ],
   },
+  {
+    name: 'Web Development',
+    line: 'Creating interactive websites and applications',
+    tools: [
+      { icon: 'html5', name: 'HTML5', color: '#e34f26' },
+      { icon: 'css3', name: 'CSS3', color: '#1572b6' },
+      { icon: 'javascript', name: 'JavaScript', color: '#f7df1e' },
+      { icon: 'bootstrap', name: 'Bootstrap', color: '#7952b3' },
+      { icon: 'react', name: 'React', color: '#149eca' },
+    ],
+  },
+
+  {
+    name: 'Tools & AI',
+    line: 'Developing, managing and shipping projects',
+    tools: [
+      { icon: 'git', name: 'Git', color: '#f03c2e' },
+      { icon: 'github', name: 'GitHub', color: '#8b949e' },
+      // { icon: 'vscode', name: 'VS Code', color: '#2f9be6' },
+      { icon: 'postman', name: 'Postman', color: '#ff6c37' },
+      { icon: 'linux', name: 'Linux', color: '#e8a400' },
+      { icon: 'jupyter', name: 'Jupyter', color: '#f37626' },
+      { icon: 'numpy', name: 'NumPy', color: '#4dabcf' },
+      { icon: 'pandas', name: 'Pandas', color: '#7aa7d9' },
+      { icon: 'opencv', name: 'OpenCV', color: '#7c5cf0' },
+      { icon: 'scikitlearn', name: 'Scikit-learn', color: '#f7931e' },
+    ],
+  },  
 ]
 
 export function StackBento() {

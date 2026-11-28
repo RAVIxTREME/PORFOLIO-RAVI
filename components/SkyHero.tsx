@@ -268,7 +268,7 @@ export function SkyHero() {
           <p className="hero-tagline">{content.nightSub}</p>
           <div className="hero-actions">
             <a className="btn btn--solid" href="#expertise">
-              See what I do
+              See what I do  →
             </a>
           </div>
         </div>

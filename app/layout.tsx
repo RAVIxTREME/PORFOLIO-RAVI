@@ -1,6 +1,5 @@
 import type { Metadata } from 'next'
 import { Anton, Inter } from 'next/font/google'
-import { THEME_INIT_SCRIPT } from '@/lib/theme'
 import { content } from '@/lib/content'
 import './globals.css'
 
@@ -22,11 +21,8 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<'/'>) {
   return (
-    // the inline script sets data-theme before hydration, hence the warning opt-out
     <html lang="en" className={`${inter.variable} ${anton.variable}`} suppressHydrationWarning>
-      <head>
-        <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
-      </head>
+      <head />
       <body>{children}</body>
     </html>
   )

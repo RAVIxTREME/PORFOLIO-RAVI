@@ -71,9 +71,9 @@ export default function Home() {
             <div className="section-head reveal">
               <span className="chip">Services</span>
               <h2 className="section-title">
-                How I can <em>help</em>
-              </h2>
-              <p className="section-lead">Here&apos;s what I take on, and how a piece of work usually goes — simple, clear, effective.</p>
+  Things I love to <em>build</em>
+</h2>
+<p className="section-lead">Turning ideas into practical projects through code, creativity, and continuous learning.</p>
             </div>
             <Services />
           </div>
@@ -140,12 +140,12 @@ export default function Home() {
         <section className="section resume" id="resume">
           <div className="container resume-grid">
             <div className="reveal">
-              <span className="chip">Résumé</span>
+              <span className="chip">Resume</span>
               <h2 className="section-title">
                 The whole story, <em>on one page</em>
               </h2>
               <p className="section-lead">
-                Education, skills, experience, projects and achievements in one PDF — the format that fits in an inbox.
+                The whole story, on one page Education, skills, experience, projects and achievements in one PDF — the format that fits in an inbox.
               </p>
               <div className="resume-actions">
                 {resume.pdf && (
@@ -154,7 +154,7 @@ export default function Home() {
                   </a>
                 )}
                 <Link className="btn btn--line" href="/resume">
-                  View full résumé →
+                  View full resume →
                 </Link>
               </div>
             </div>
@@ -171,15 +171,15 @@ export default function Home() {
           <Connect />
           <figure className="quote reveal">
             <blockquote>
-              <p>Make it work, make it right, make it fast.</p>
+              <p>Today I build the basics. Tomorrow, the AI.</p>
             </blockquote>
-            <figcaption>— Kent Beck</figcaption>
+            <figcaption>— Ravi Bhosale</figcaption>
           </figure>
           <footer className="footer">
             <span>
-              © {new Date().getFullYear()} {content.name}
+              © {new Date().getFullYear()} {content.name}. All rights reserved.
             </span>
-            <span>{content.location}</span>
+            <span>Designed and built by <a href="https://github.com/RAVIxTREME" target="_blank" rel="noopener noreferrer">Ravi Bhosale</a></span>
           </footer>
         </section>
       </main>

@@ -15,6 +15,24 @@ import {
   siRedis,
   siSupabase,
   siTypescript,
+  siJavascript,
+  siCplusplus,
+  siHtml5,
+  siCss,
+  siBootstrap,
+  siDjango,
+  siMysql,
+  siGithub,
+  siC,
+  siFastapi,
+  siExpress,
+  // siVisualstudiocode,
+  siPostman,
+  siNumpy,
+  siPandas,
+  siOpencv,
+  siScikitlearn,
+  
 } from 'simple-icons'
 
 // line icons for the about-section facts (24px grid, drawn with currentColor)
@@ -120,6 +138,23 @@ const BRANDS = {
   linux: siLinux,
   flask: siFlask,
   jupyter: siJupyter,
+  javascript: siJavascript,
+  cpp: siCplusplus,
+  html5: siHtml5,
+  css3: siCss,
+  bootstrap: siBootstrap,
+  django: siDjango,
+  mysql: siMysql,
+  github: siGithub,
+  c:siC,
+  fastapi: siFastapi,
+  express: siExpress,
+  // vscode: siVisualstudiocode,
+  postman: siPostman,
+  numpy: siNumpy,
+  pandas: siPandas,
+  opencv: siOpencv,
+  scikitlearn: siScikitlearn,
 } as const
 
 export type TechIconName = keyof typeof BRANDS | 'aws'

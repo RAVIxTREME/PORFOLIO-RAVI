@@ -196,11 +196,11 @@ export function IdCard() {
                   </div>
                   <div>
                     <dt>Studying</dt>
-                    <dd>{content.education.school}</dd>
+                    <dd>{content.education[1].degree}</dd>
                   </div>
                   <div>
-                    <dt>Valid thru</dt>
-                    <dd>{content.education.period.split('–')[1]?.trim()}</dd>
+                    {/* <dt>Valid thru</dt>
+                    <dd>{content.education[0].period.split('–')[1]?.trim()}</dd> */}
                   </div>
                 </dl>
                 <span className="idcard-barcode" aria-hidden />

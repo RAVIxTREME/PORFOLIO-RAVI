@@ -3612,9 +3612,9 @@ button.poster-link {
     opacity 0.8s ease;
 }
 
-.svc-tile:last-child {
+/* .svc-tile:last-child {
   grid-column: span 2;
-}
+} */
 
 .reveal-ready .svc-tile.reveal {
   transition-delay: calc(var(--i) * 0.07s);

@@ -5,16 +5,17 @@ import { FactIcon, type FactIconName } from './icons'
 type Service = { title: string; blurb: string; icon: FactIconName }
 
 const SERVICES: Service[] = [
-  { title: 'Backend & APIs', blurb: 'REST APIs, auth and caching built to hold 400–500 RPM.', icon: 'api' },
-  { title: 'Mobile apps', blurb: 'Flutter and React Native, from first screen to the store.', icon: 'phone' },
-  { title: 'Deploy & DevOps', blurb: 'Docker, CI/CD and cloud VMs — shipped and kept up.', icon: 'cloud' },
+  { title: 'Python Development', blurb: 'Scripts, automation and applications that save time and solve real problems.', icon: 'api' },
+  { title: 'Web Development', blurb: 'Fast, responsive websites and web apps that work well on every screen.', icon: 'phone' },
+  { title: 'Programming Languages', blurb: 'Ravix, my own statically typed interpreted language (in development), built to understand how languages really work.', icon: 'cloud' },
+  { title: 'AI & Machine Learning', blurb: 'Turning data into insight, with intelligent features from computer vision to smart tools.', icon: 'api' },
 ]
 
 const STEPS = [
-  { title: 'Understand', blurb: 'What problem, for whom, and what “done” looks like.' },
-  { title: 'Design the system', blurb: 'Data model, APIs and the failure cases, on paper first.' },
-  { title: 'Build & test', blurb: 'Small, reviewable pieces with the hard paths covered.' },
-  { title: 'Ship & monitor', blurb: 'Deploy, watch it in production, and iterate.' },
+  { title: 'Python Development', blurb: 'Building applications, automating tasks, and exploring creative solutions with Python.', icon: 'api' },
+  { title: 'Web Development', blurb: 'Creating responsive websites and interactive applications with modern web technologies.', icon: 'phone' },
+  { title: 'Programming Languages', blurb: 'Developing Ravix, my own statically typed interpreted language, and exploring how languages work behind the scenes.', icon: 'cloud' },
+  { title: 'AI & Machine Learning', blurb: 'Exploring artificial intelligence and building projects that make technology smarter.', icon: 'api' },
 ]
 
 /** what I can help with, plus how a piece of work usually goes */
