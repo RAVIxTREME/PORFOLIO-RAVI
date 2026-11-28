@@ -40,7 +40,7 @@ export function Nav() {
 
   return (
     <header className={`nav intro${mode === 'sky' ? '' : ` nav--${mode}`}`}>
-      <a className="nav-logo" href="#top">
+      <a className="nav-logo" href="#">
         {content.firstName}
         <span>.</span>
       </a>
@@ -57,11 +57,11 @@ export function Nav() {
             <circle cx="11" cy="11" r="6.5" />
             <path d="m16 16 4.5 4.5" />
           </svg>
-          <kbd>⌘K</kbd>
+          <kbd>Search</kbd>
         </button>
         <ThemeToggle />
         <Link className="nav-cta" href="/resume">
-          Résumé
+          Resume
         </Link>
       </div>
     </header>

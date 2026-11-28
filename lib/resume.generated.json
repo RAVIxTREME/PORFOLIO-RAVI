@@ -1,8 +1,8 @@
 {
   "pdf": "/Ravi_Bhosale_Resume.pdf",
   "name": "Ravi Bhosale",
-  "email": null,
-  "location": "Nashik, Maharashtra, India",
+  "email": "ravixtreme7@gmail.com",
+  "location": "PYTHON FULL STACK DEVELOPER",
   "links": [
     {
       "href": "https://github.com/RAVIxTREME",
@@ -15,17 +15,116 @@
   ],
   "sections": [
     {
+      "title": "Professional Summary",
+      "entries": [],
+      "bullets": [],
+      "rows": [],
+      "notes": [
+        "Python-focused full-stack developer with hands-on experience building web applications using Django, React, REST APIs, and MySQL. Interested in programming language design and currently developing Ravix, a custom language with a lexer, parser, and interpreter. Strong foundation in programming fundamentals, web development, and collaborative project delivery."
+      ]
+    },
+    {
+      "title": "Technical Skills",
+      "entries": [],
+      "bullets": [],
+      "rows": [
+        {
+          "label": "Languages",
+          "value": "Python, JavaScript, C, C++, HTML, CSS"
+        },
+        {
+          "label": "Frameworks & APIs",
+          "value": "Django, React, Django REST Framework, REST APIs"
+        },
+        {
+          "label": "Databases & Tools",
+          "value": "MySQL, Git, VS Code, Railway, Vercel"
+        },
+        {
+          "label": "Focus Areas",
+          "value": "Full-stack web development, authentication systems, compiler design, ASTs"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Projects",
+      "entries": [
+        {
+          "title": "Ravix Language (In Progress)",
+          "subtitle": "",
+          "meta": "",
+          "bullets": [],
+          "rows": [],
+          "notes": [
+            "Developing a custom programming language from scratch with a dedicated .rx file extension. Building a lexer, parser, and interpreter in Python; planned tooling includes a command-line interface and VS Code extension."
+          ]
+        },
+        {
+          "title": "Pixora",
+          "subtitle": "Full-Stack Blogging Platform",
+          "meta": "",
+          "bullets": [],
+          "rows": [],
+          "notes": [
+            "Built a blogging platform using React and Django REST Framework, with MySQL as the database."
+          ]
+        },
+        {
+          "title": "Django Authentication System",
+          "subtitle": "",
+          "meta": "",
+          "bullets": [],
+          "rows": [],
+          "notes": [
+            "Created a full-stack login system featuring user profiles and login-history tracking, backed by MySQL and deployed on Railway."
+          ]
+        },
+        {
+          "title": "Department of AI & ML Webpage",
+          "subtitle": "",
+          "meta": "",
+          "bullets": [],
+          "rows": [],
+          "notes": [
+            "Led a team mini-project to build a department webpage using HTML and CSS; version-controlled with Git and deployed on Vercel."
+          ]
+        },
+        {
+          "title": "Candy Reward",
+          "subtitle": "",
+          "meta": "",
+          "bullets": [],
+          "rows": [],
+          "notes": [
+            "Built an early solo web project during ITI using HTML and CSS."
+          ]
+        }
+      ],
+      "bullets": [],
+      "rows": [],
+      "notes": []
+    },
+    {
       "title": "Education",
       "entries": [
         {
-          "title": "Diploma in Engineering, MSBTE, Maharashtra",
-          "subtitle": "",
-          "meta": "First semester (current)",
+          "title": "Diploma in Artificial Intelligence & Machine Learning",
+          "subtitle": "In progress (2026)",
+          "meta": "",
+          "bullets": [],
+          "rows": [],
+          "notes": []
+        },
+        {
+          "title": "ITI",
+          "subtitle": "Computer Operator and Programming Assistant (COPA) — Completed; Grade: 88.90%",
+          "meta": "",
           "bullets": [],
           "rows": [
             {
-              "label": "Course",
-              "value": "Basic Mathematics (311302)"
+              "label": "Further study goal",
+              "value": "B.Tech in AI/ML through lateral entry."
             }
           ],
           "notes": []
@@ -36,38 +135,13 @@
       "notes": []
     },
     {
-      "title": "Projects",
-      "entries": [
-        {
-          "title": "Study Alert (in progress)",
-          "subtitle": "Python · OpenCV · Webcam",
-          "meta": "",
-          "bullets": [
-            "Webcam app that detects phone use and distraction, then sends an alert."
-          ],
-          "rows": [],
-          "notes": []
-        }
-      ],
-      "bullets": [],
-      "rows": [],
-      "notes": []
-    },
-    {
-      "title": "Skills",
+      "title": "Current Focus",
       "entries": [],
       "bullets": [],
-      "rows": [
-        {
-          "label": "Languages",
-          "value": "Python"
-        },
-        {
-          "label": "Tools",
-          "value": "Jupyter, Git, Linux"
-        }
-      ],
-      "notes": []
+      "rows": [],
+      "notes": [
+        "Building the Ravix programming language; strengthening React.js and AI/ML skills; developing practical full-stack applications."
+      ]
     }
   ]
 }
