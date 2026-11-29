@@ -58,12 +58,15 @@ export const content = {
       period: 'Completed',
       grade: 'A – 88.90%',
       status: 'Completed',
+      logo: '/logos/iti.png',
     },
     {
       degree: 'Diploma in Artificial Intelligence & Machine Learning',
       school: 'Mahavir Polytechnic, Nashik. Maharashtra',
       period: '2026 – Present',
       status: 'Currently pursuing',
+      logo: '/logos/diploma.png',
+
     },
   ],
   

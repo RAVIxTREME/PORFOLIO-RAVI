@@ -27,13 +27,25 @@ const initials = (name: string) =>
     .join('')
     .toUpperCase()
 
+type Item = {
+  key: string
+  period: string
+  title: string
+  org: string
+  where: string
+  bullets: string[]
+  current: boolean
+  edu: boolean
+  logo?: string
+}
+
 /**
  * Experience as a vertical timeline: a spine down the middle that fills red as
  * you scroll (TimelineProgress drives --tp), cards alternating either side on
  * wide screens, a single column on phones. Education closes it off.
  */
 export function Timeline() {
-  const items = [
+  const items: Item[] = [
     ...content.experience.map((r) => ({
       key: r.company,
       period: r.period,
@@ -50,9 +62,10 @@ export function Timeline() {
       title: e.degree,
       org: e.school,
       where: '',
-      bullets: e.grade ? [`Grade: ${e.grade}`] : ([] as string[]),
+      bullets: e.grade ? [`Grade: ${e.grade}`] : [],
       current: /present/i.test(e.period),
       edu: true,
+      logo: e.logo,
     })),
   ]
 
@@ -73,7 +86,7 @@ export function Timeline() {
           <article className="tl-card">
             <header className="tl-head">
               <span className="tl-logo" aria-hidden>
-                {initials(it.org)}
+                {it.logo ? <img src={it.logo} alt="" /> : initials(it.org)}
               </span>
               <div className="tl-heading">
                 <h3 className="tl-title">{it.title}</h3>
