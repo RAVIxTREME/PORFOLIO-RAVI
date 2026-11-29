@@ -77,7 +77,7 @@ export const content = {
     
   ],
   // internships or jobs here as they happen
-  experience: [] satisfies Role[],
+  experience: [] as Role[],
   projects: [
     {
     slug: 'study-alert',
